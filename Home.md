@@ -13,4 +13,3 @@ Welcome to the ids-basecamp wiki!
   - [edc-extensions-fork](https://github.com/ids-basecamp/edc-extensions-fork): Fork of the [sovity/edc-extensions](https://github.com/sovity/edc-extensions)
   - [ids-infomodel-java](https://github.com/ids-basecamp/ids-infomodel-java): Fork and building setup of the IDS InfoModel source code
   - [gradle-plugins-fork](https://github.com/ids-basecamp/gradle-plugins-fork): Fork of [eclipse-edc/GradlePlugins](https://github.com/eclipse-edc/GradlePlugins)
-  - 
