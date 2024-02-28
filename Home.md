@@ -1,6 +1,6 @@
 Welcome to the ids-basecamp wiki!
 
-# Overview over the IDS Basecamp components
+# Overview of the IDS Basecamp components
 
 - Primary Components
   - [Connector](https://github.com/ids-basecamp/connector)
